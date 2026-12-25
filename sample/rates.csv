@@ -1,0 +1,12 @@
+importer,hs_prefix,origin,kind,program,unit,amount,valid_from,valid_to
+XA,9901,*,base,STANDARD,percent,8,2030-01-01,2030-06-30
+XA,9901,*,base,STANDARD,percent,6.5,2030-07-01,
+XA,990120,*,base,STANDARD,percent,12,2030-01-01,
+XA,9902,*,base,STANDARD,per_kg,0.45,2030-01-01,
+XA,9901,XD,preference,TREATY-AD,percent,2,2030-01-01,
+XA,9901,XC,additional,SAFEGUARD,percent,15,2030-04-01,2030-12-31
+XB,9901,*,base,STANDARD,percent,4,2030-01-01,
+XB,9902,*,base,STANDARD,percent,0,2030-01-01,
+XB,9902,XC,additional,ANTIDUMPING,percent,22.4,2030-03-15,
+XB,9903,XE,preference,TREATY-BE,percent,0,2030-01-01,
+XB,9903,*,base,STANDARD,percent,9,2030-01-01,

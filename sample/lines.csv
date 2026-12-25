@@ -1,0 +1,12 @@
+shipment_id,line_no,description,hs_code,origin,price,weight_kg,origin_certificate
+SH-01,1,Desk lamp,9901.10.00,XC,8000.00,300,no
+SH-01,2,Garden lamp,9901.20.00,XC,4000.00,200,no
+SH-02,1,Desk lamp,9901.10.00,XD,6000.00,240,yes
+SH-02,2,Wall lamp,9901.30.00,XE,2500.00,80,no
+SH-03,1,Steel bracket,9902.10.00,XC,7000.00,500,no
+SH-03,2,Desk lamp,9901.10.00,XD,5000.00,250,no
+SH-04,1,Canvas bag,9903.00.10,XE,3000.00,100,no
+SH-04,2,Canvas bag large,9903.00.20,XE,4500.00,200,yes
+SH-05,1,Steel bracket,9902.10.00,XD,2400.00,360,no
+SH-05,2,Garden lamp,9901.20.00,XE,1800.00,40,no
+SH-06,1,Unlisted sample,9904.00.00,XD,700.00,30,no

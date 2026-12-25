@@ -1,0 +1,17 @@
+[project]
+name = "customs-entry-audit"
+version = "0.1.0"
+description = "Recalculate import duty and landed cost, and explain mistakes in filed customs entries"
+requires-python = ">=3.11"
+license = "PolyForm-Noncommercial-1.0.0"
+license-files = ["LICENSE"]
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["entry_audit"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
